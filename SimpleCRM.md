@@ -31,4 +31,8 @@
 - REST Api
 - (third party) web service
 - JSON Web Token (JWT Authetication) https://blog.brunoscopelliti.com/authentication-to-a-restful-web-service-in-an-angularjs-web-app/
+
+
+
+Possibles: BigData, Nginx
  
