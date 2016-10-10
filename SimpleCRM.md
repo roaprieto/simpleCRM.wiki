@@ -24,6 +24,8 @@
 
 
 ### Others
+- PHPStorm
+- Netbeans
 - Balsamiq / Marvel
 - UX
 - REST Api
