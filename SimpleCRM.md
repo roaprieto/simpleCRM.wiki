@@ -8,11 +8,13 @@
 - Postman
 
 ## Tools
-### PHP http://codeception.com/quickstart
+### PHP
 - composer
-- TDD with PHPUnit Symfony3
-- ApiGen, PHPDoc
+- TDD with PHPUnit Symfony3 and https://github.com/liip/LiipFunctionalTestBundle
+- PHPDoc
 - Quality tools
+- http://codeception.com/quickstart
+- https://knpuniversity.com/tracks/symfony
 
 ### JavaScript
 - bower
@@ -26,6 +28,7 @@
 ### Others
 - PHPStorm
 - Netbeans
+- Jenkins
 - Balsamiq / Marvel
 - UX
 - REST Api
