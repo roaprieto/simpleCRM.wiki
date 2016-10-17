@@ -1,5 +1,5 @@
 ## Languages
-- REST API with Symfony3 (PHP)
+- REST API with Symfony3 (PHP's MVC framework)
 - REST API consumed by Angular2 / TypeScript (JavaScript / ES6)
 - Bootstrap 3 (CSS3)
 
