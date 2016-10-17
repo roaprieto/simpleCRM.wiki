@@ -34,7 +34,7 @@
 
 
 
-### Possibles (wanted): 
+### Possibles: 
 - BigData
 - Nginx
 - Microservices and ApiTestCase
