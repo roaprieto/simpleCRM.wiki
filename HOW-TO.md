@@ -14,11 +14,11 @@ http://confluence.jetbrains.com/display/PhpStorm/Tutorials?mail=trial&mkt_tok=ey
 ## Symfony
 
 ### Deploy Application
-php composer.phar install -o
-php bin/console cache:clear
-php bin/console assets:install /web
-php bin/console fos:js-routing:dump
-php bin/console assetic:dump
+php composer.phar install -o  
+php bin/console cache:clear  
+php bin/console assets:install /web  
+php bin/console fos:js-routing:dump  
+php bin/console assetic:dump  
 
 ### Code Standards
 http://symfony.com/doc/current/contributing/code/standards.html
